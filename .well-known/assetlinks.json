@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.gintoi.posei",
+    "sha256_cert_fingerprints": ["AF:70:D0:71:E9:CD:5B:96:6E:56:81:92:79:B8:A2:20:BE:30:33:A7:BD:73:93:82:60:80:22:6F:83:74:B0:6F"]
+  }
+}]
